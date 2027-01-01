@@ -1,5 +1,6 @@
 # Waterlogging Early Warning System (Delhi)
 
+> Built as a team for the WeMakeDevs x AWS Environmental Hacks (Oct 2026) by Vatsal Gupta, Shashwat Tripathi, Avika Thapliyal and Yashika Verma. Original repository: https://github.com/Shash-012/waterlogging-aws
 Every monsoon, the same Delhi underpasses and junctions flood: Minto Bridge, Pragati Maidan tunnel, ITO, Dhaula Kuan. Buses get stuck, ambulances get diverted, and the traffic police and pump crews usually learn about it from news reports and social media after the water is already there.
 
 This project scores 69 known Delhi waterlogging hotspots every hour from the rain forecast and each spot's terrain and history. It shows the risk on a dashboard for city officials, plans where to send a limited number of pumps, and sends a one-click warning in English and Hindi to Telegram groups for the traffic police and resident welfare associations (RWAs). A replay player re-runs past storms using only the forecasts that existed at each hour, so the warning time it shows is honest.
